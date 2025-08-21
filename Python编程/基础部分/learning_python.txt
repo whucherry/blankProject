@@ -1,0 +1,4 @@
+In python you can change data type and set data
+In python you can long-time to repeat
+In python you can use if to check
+In python you can use def and class to the learn reality
